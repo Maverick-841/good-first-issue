@@ -41,7 +41,7 @@ To use Good First Issue, you'll need to have a few things installed:
 
 ## Usage
 
-This module is an interactive CLI. If you're looking for a module to use in an application, check out [libgfi](https://www.npmjs.com/package/libgfi).
+This module is an interactive command-line tool. If you're looking for a module to use in an application, check out [libgfi](https://www.npmjs.com/package/libgfi).
 
 ### Installation
 
